@@ -1,0 +1,66 @@
+/*                     UN Village
+
+                    THREAD TEMPLATE
+
+      MADE BY SARGENT, DO NOT REMOVE THE CREDITS            */
+
+/*BASE*/
+#sgt_un1 {
+width: 500px;
+height: auto;
+padding: 20px;
+background: #1a1a1a;
+border: 35px solid #1c1c1c;
+outline: 1px solid #000;
+font: 11px calibri;
+text-transform: lowercase;
+color: #000;
+text-align: justify;
+}
+
+
+/*IMAGEM*/
+#sgt_un2 {
+width: 500px;
+height: 200px;
+background: #ff8d00 center/cover;
+background-blend-mode: multiply;
+margin-bottom: 20px;
+}
+
+/*TEXTO*/
+#sgt_un3 {
+width: 450px;
+border-left: 5px solid #fff;
+font: italic 900 50px 'playfair display';
+line-height: 50px;
+text-transform: uppercase;
+text-align: left;
+color: #f1f1f1;
+float: left;
+margin: 90px 0px 0px 10px;
+ white-space: pre-line;
+}
+
+#sgt_un4:first-letter {
+float: left;
+padding-right: 15px;
+font: italic 900 70px 'playfair display';
+color: #ff8d00;
+text-transform: uppercase;
+margin: -20px 0px;
+}
+
+/*CR*/
+#suncr {
+width: 610px; 
+text-align: right; 
+font: bold 7px arial; 
+letter-spacing: 1px; 
+margin: 2px 0px;
+}
+
+.sccr { 
+opacity: .7; 
+font-style: italic;
+}
