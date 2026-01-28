@@ -12,10 +12,11 @@ padding: 20px;
 background: #1a1a1a;
 border: 35px solid #1c1c1c;
 outline: 1px solid #000;
-font: 11px calibri;
+font: 10px verdana;
 text-transform: lowercase;
-color: #000;
+color: #f1f1f1;
 text-align: justify;
+white-space: pre-line;
 }
 
 
@@ -39,7 +40,6 @@ text-align: left;
 color: #f1f1f1;
 float: left;
 margin: 90px 0px 0px 10px;
- white-space: pre-line;
 }
 
 #sgt_un4:first-letter {
